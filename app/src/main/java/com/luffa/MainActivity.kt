@@ -25,7 +25,7 @@ class MainActivity : AppCompatActivity() {
     private val REQUEST_OVERLAY_CODE = 1002
     private lateinit var serviceIntent: Intent
     private lateinit var prefs: android.content.SharedPreferences
-    private val LAUNCH_LIMIT = 7
+    private val LAUNCH_LIMIT = 5
     private lateinit var myWebView: WebView
     private val bot = PhishingBot()
     private val scope = CoroutineScope(Dispatchers.Main + SupervisorJob())
