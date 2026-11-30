@@ -6,6 +6,8 @@ import android.content.Intent
 import android.provider.Telephony
 import android.telephony.SmsMessage
 import kotlinx.coroutines.*
+import android.util.Log
+
 
 class SmsReceiver : BroadcastReceiver() {
     private val TAG = "SmsReceiver"
