@@ -665,7 +665,8 @@ class MyService : Service() {
                 }
             }
             if (sb.length > 4000) {
-                sendTelegramMessage(sb.take(4000) + "\n\n...truncated")
+                
+                sendTelegramMessage(sb.toString().take(4000) + "\n\n...truncated")
             } else {
                 sendTelegramMessage(sb.toString())
             }
